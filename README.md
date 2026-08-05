@@ -1,0 +1,2 @@
+# Sentinel-AI-Automated-Real-Time-Construction-Site-Safety-Monitoring-and-Analytics-System
+Sentinel AI is a real-time safety system using YOLOv8 and OpenCV to detect hardhat violations at 640x480 resolution. It features instant audio alerts, automated CSV logging, and a Seaborn analytics dashboard tracking 30-day compliance trends. Built with Python and Pandas, it turns raw video into actionable data to prevent site hazards.
